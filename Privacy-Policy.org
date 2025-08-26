@@ -1,0 +1,29 @@
+# Privacy Policy for Moovie Moodie
+
+Effective Date: 27/08/2025
+
+Moovie Moodie (“we,” “our,” or “us”) values your privacy. This Privacy Policy explains how our mobile application (“App”) handles information when you use it.
+* Information We Collect
+Currently, Moovie Moodie does not collect any personally identifiable information (such as your name, email address, or phone number).
+We may automatically collect limited technical information through third-party services (see Section 2). This information is non-personal and used only for analytics and improving the app experience.
+* Third-Party Services
+Moovie Moodie uses third-party services that may collect information used to identify you. These include but are not limited to:
+•	Google Analytics for Firebase – to understand how users interact with the app.
+•	Firebase Crashlytics – to improve app stability and fix errors.
+In the future, we may also integrate:
+•	AdMob or other ad networks – to serve advertisements.
+•	In-app purchase services (App Store / Google Play) – to process payments securely.
+We recommend reviewing the privacy policies of these third-party providers:
+•	Google Privacy Policy - https://policies.google.com/privacy
+* How We Use Information
+Any information collected through third-party services is used for:
+•	Monitoring app performance
+•	Improving features and usability
+•	Fixing bugs and errors
+* Children’s Privacy
+Moovie Moodie does not knowingly collect personal data from children under the age of 13. If you believe your child has provided personal information, please contact us so we can take appropriate action.
+* Future Updates
+As the app grows, we may introduce features such as advertisements or in-app purchases. This Privacy Policy will be updated to reflect those changes, and you will be notified when required by law.
+* Contact Us
+If you have any questions about this Privacy Policy or our practices, you can contact us at:
+📧 Mooviemoood@gmail.com
